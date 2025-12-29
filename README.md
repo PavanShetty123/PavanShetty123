@@ -22,7 +22,7 @@
 
 ### 🌐 My Projects
 - 🔗 **Portfolio Website**  
-  👉 https://pavanshetty123.github.io/portfolio-website/
+  👉https://pavanshetty123.github.io/resume-site/
 
 ---
 
